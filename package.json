@@ -1,0 +1,22 @@
+{
+  "name": "layout-catalog",
+  "version": "1.0.0",
+  "description": "Adaptive and interactive product catalog landing page",
+  "scripts": {
+    "start": "parcel src/index.html",
+    "build": "parcel build src/index.html --public-url ./",
+    "format": "prettier --ignore-path .prettierignore --write './src/**/*.{html,css,scss}'"
+  },
+  "keywords": [
+    "portfolio",
+    "catalog",
+    "landing"
+  ],
+  "author": "Pavlo",
+  "license": "ISC",
+  "devDependencies": {
+    "@parcel/transformer-sass": "^2.16.4",
+    "parcel": "^2.16.4",
+    "prettier": "^3.3.2"
+  }
+}
